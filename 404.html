@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirecting to unvibe.org</title>
+  <link rel="canonical" href="https://unvibe.org/">
+  <meta name="robots" content="noindex">
+  <!-- GitHub Pages serves this file for any unknown path, so it catches every
+       bettervibe.org sub-path. JS re-attaches the original path on unvibe.org. -->
+  <meta http-equiv="refresh" content="0; url=https://unvibe.org/">
+  <script>
+    (function () {
+      var target = "https://unvibe.org" + window.location.pathname + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <p>bettervibe.org is now <a href="https://unvibe.org/">unvibe.org</a>. Redirecting you now.</p>
+</body>
+</html>
